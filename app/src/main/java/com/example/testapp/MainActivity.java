@@ -121,7 +121,7 @@ public class MainActivity extends Activity {
         });
 
         // અહીં તમારું IP અથવા લાઈવ URL સેટ કરેલું છે
-        myWebView.loadUrl("http://192.168.2.50/DNDFinal_Hostinger/public_html/vendor_login.php");
+        myWebView.loadUrl("https://dukannadware.freedev.app/");
     }
 
     private void requestInitialPermissions() {
