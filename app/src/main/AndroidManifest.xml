@@ -32,7 +32,7 @@
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
-        android:label="Vendor Panel Dukan Na Dware"
+        android:label="Admin Panel Dukan Na Dware"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Light.NoTitleBar"
         android:usesCleartextTraffic="true">
